@@ -41,7 +41,7 @@ export default function Projects() {
     <section id="projects" className="py-16 border-t border-slate-800/80">
       <div className="mb-12">
         <h2 className="text-3xl font-bold tracking-tight text-white mb-2">Featured Projects</h2>
-        <p className="text-slate-400">Showcasing enterprise Java systems, full-stack MERN apps, and React frontends.</p>
+        <p className="text-slate-400">Showcasing enterprise Java systems, full-stack , and React frontends.</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

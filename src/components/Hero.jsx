@@ -13,10 +13,10 @@ export default function Hero() {
           Hi, I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Vaibhav S. Chavan</span>
         </h1>
         <p className="text-xl sm:text-2xl font-medium text-slate-300 mb-6">
-          Software Engineer | Enterprise Java & Full-Stack Developer
+          Java Full-Stack Developer | Spring Boot & React
         </p>
         <p className="text-slate-400 max-w-2xl text-base sm:text-lg mb-8 leading-relaxed">
-          Engineering student specializing in robust enterprise backend architectures with Spring Boot and dynamic user interfaces using the MERN stack and React. Passionate about writing clean, scalable code and building production-ready systems.
+          Information Science & Engineering graduate building full-stack applications with Java, Spring Boot and React. Experienced in REST APIs, Spring Security with JWT, role-based access control, Redis caching and payment gateway integration. Looking to bring end-to-end ownership to a Java Full-Stack role.
         </p>
         <div className="flex flex-wrap gap-4">
           <a 
