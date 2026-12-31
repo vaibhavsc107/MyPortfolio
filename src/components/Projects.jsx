@@ -2,28 +2,37 @@ import React from 'react';
 
 const projectsData = [
   {
-    title: "Enterprise Inventory & Supply Chain Hub",
+    title: "Book-My-Ticket — Full-Stack Movie Ticket Booking Platform",
     category: "Java Enterprise",
-    description: "Robust backend inventory system featuring Role-Based Access Control (RBAC), Spring Security (JWT), MySQL integration, global exception handling, and full containerization via Docker.",
-    tags: ["Java 17", "Spring Boot", "Spring Data JPA", "MySQL", "Docker"],
-    github: "https://github.com",
-    live: "https://github.com"
+    description: "Movie ticket booking platform with customer and admin workflows, email OTP registration, show-based seat selection with transactional integrity, Razorpay payments, QR-code tickets, and Redis session caching with Spring Security (JWT).",
+    tags: ["Java 17", "Spring Boot", "Spring Data JPA", "MySQL", "Redis", "Razorpay", "Thymeleaf"],
+    github: "https://github.com/vaibhavsc107/Book-My-Ticket-main",
+    live: "https://github.com/vaibhavsc107/Book-My-Ticket-main"
   },
   {
-    title: "Full-Stack Attendance Tracking System",
-    category: "MERN Stack",
-    description: "End-to-end attendance management platform with time-gated data entry restrictions, robust server-side validation, and automated dynamic PDF report generation.",
-    tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
-    github: "https://github.com",
-    live: "https://github.com"
+    title: "Employee Management System",
+    category: "Java Backend",
+    description: "RESTful employee management system with a layered architecture, BCrypt password encryption, OTP-based account verification, role-based authorization (ADMIN/USER), input validation, and centralized exception handling.",
+    tags: ["Java 21", "Spring Boot", "Spring Security", "Hibernate", "MySQL", "REST APIs"],
+    github: "https://github.com/vaibhavsc107/ems",
+    live: "https://github.com/vaibhavsc107/ems"
+
   },
   {
-    title: "Cricket Second-Innings Win Probability Predictor",
-    category: "React & Frontend",
-    description: "Interactive data visualization dashboard that simulates match conditions and calculates live win probabilities utilizing regression machine learning backends.",
-    tags: ["React.js", "Tailwind CSS", "Python", "Streamlit Integration"],
-    github: "https://github.com",
-    live: "https://github.com"
+    title: "TaskFlow Pro — Project Management Dashboard",
+    category: "React Frontend",
+    description: "Responsive project management dashboard with an interactive Kanban board, task priorities, debounced search, persistent storage, client-side authentication with protected routes, and a dark-themed UI.",
+    tags: ["React", "JavaScript", "Vite", "Tailwind CSS", "React Router", "Context API"],
+    github: "https://github.com/vaibhavsc107/taskflow-pro",
+    live: "https://github.com/vaibhavsc107/taskflow-pro"
+  },
+  {
+    title: "IPL Win Probability Prediction",
+    category: "Machine Learning",
+    description: "Interactive dashboard that predicts a team's win probability in real time, using engineered match features and a Logistic Regression model with 81% test accuracy.",
+    tags: ["Python", "Streamlit", "Pandas", "Scikit-learn"],
+    github: "https://github.com/vaibhavsc107/IPL-Win-Probability-Prediction",
+    live: "https://github.com/vaibhavsc107/IPL-Win-Probability-Prediction"
   }
 ];
 
